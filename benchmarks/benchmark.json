@@ -1,0 +1,47 @@
+{
+  "note": "Local reproducible comparison of the same artwork; not a hidden-case or platform score.",
+  "spec": {
+    "width_mm": 90,
+    "height_mm": 64,
+    "dpi": 300,
+    "color_mode": "RGB",
+    "compression": "lzw",
+    "format": "TIFF"
+  },
+  "baseline": {
+    "approach": "baseline: raw plt.savefig",
+    "sets_physical_size_from_spec": false,
+    "reads_back_dpi": false,
+    "reads_back_color": false,
+    "reads_back_compression": false,
+    "has_preflight": false,
+    "result_follows_contract": false,
+    "measured_width_mm": 152.4,
+    "measured_dpi": 300.0,
+    "measured_color": "RGBA",
+    "measured_compression": "none"
+  },
+  "skill": {
+    "approach": "this skill",
+    "sets_physical_size_from_spec": true,
+    "reads_back_dpi": true,
+    "reads_back_color": true,
+    "reads_back_compression": true,
+    "has_preflight": true,
+    "result_follows_contract": true,
+    "measured_width_mm": 90.0,
+    "measured_dpi": 300.0,
+    "measured_color": "RGB",
+    "measured_compression": "lzw",
+    "preflight_checks": 13,
+    "contract_missing": []
+  },
+  "checkpoints_won_by_skill": [
+    "sets_physical_size_from_spec",
+    "reads_back_dpi",
+    "reads_back_color",
+    "reads_back_compression",
+    "has_preflight",
+    "result_follows_contract"
+  ]
+}
